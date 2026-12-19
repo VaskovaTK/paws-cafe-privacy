@@ -50,10 +50,10 @@ back to the game so it can unlock the content. Google's Play terms and privacy p
 ## Children
 
 The game is suitable for a general audience, including families. It does not knowingly
-collect personal data from anyone, children included. Ads are requested with Google's
-child-appropriate and non-personalised settings where Google's own signals require it.
-If you believe a child's data has somehow been collected through the game, write to the
-address below and we will help you have it removed.
+collect personal data from anyone, children included. Every ad request the game makes is
+capped at Google's **G** content rating, the one meant for all ages, so mature advertising
+is never shown in the game. If you believe a child's data has somehow been collected
+through the game, write to the address below and we will help you have it removed.
 
 ## Permissions the game requests
 
