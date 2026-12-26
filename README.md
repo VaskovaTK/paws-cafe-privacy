@@ -1,6 +1,8 @@
 # Privacy Policy — Paws Cafe: Cooking Game
 
-**Last updated: 19 December 2026**
+**Last updated: 26 December 2026**
+
+> Read it as a web page: **https://vaskovatk.github.io/paws-cafe-privacy/**
 
 Paws Cafe: Cooking Game ("the game") is an Android game published on Google Play by an
 independent developer. This policy explains what the game does and does not collect.
